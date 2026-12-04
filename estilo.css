@@ -1,0 +1,69 @@
+body {
+    margin: auto;
+    padding: 0;
+    min-height: 100vh;
+    background-image: url(im/lalalal/bg-4.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.hero{
+    text-align: center;
+}
+
+.hero h1{ 
+    padding: 110px;
+    text-transform: uppercase;
+    color: white;
+    text-shadow: 2px 2px 3px black;
+    font-size: 50px;
+    margin-bottom: 0px;
+}
+
+.hero p{
+    background-color: rgba(0, 0, 0, 0.386);
+    color: white;
+    margin: 150px;
+    padding: 8px;
+    margin-top: 0;
+    border-bottom: 2px solid white;
+}
+
+.fundo {
+    background-color: white;
+    margin: 70px auto;
+    width: fit-content;
+    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+.plano{
+    overflow: hidden;
+    width: 250px;
+}
+
+.plano img{
+    width: 100%;
+    display: block;
+}
+
+.plano h2{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    margin: 0;
+    background-color: rgba(0, 0, 0, 0.793);
+    color: white;
+    text-align: left;
+    font-size: 10px;
+}
+
+
+
+
+
